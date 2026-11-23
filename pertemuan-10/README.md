@@ -34,7 +34,7 @@ Membuat struktur tabel kontak dengan total 9 atribut.
 
 
 
-Memasukkan data awal ke tabel kontak dengan identitas Army Steven Lubis, semester 1, tanggal 2026-11-23, dan program studi TI. Kolom id dibiarkan kosong agar terisi otomatis.
+Memasukkan data awal ke tabel kontak dengan identitas Army Steven Lubis, semester 1, tanggal 2026-11-19, dan program studi TI. Kolom id dibiarkan kosong agar terisi otomatis.
 
 
 
