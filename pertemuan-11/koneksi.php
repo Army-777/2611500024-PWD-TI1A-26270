@@ -1,14 +1,13 @@
-
 <?php
+// Konfigurasi koneksi ke basis data MySQL.
 $host = "localhost";
 $user = "root";
 $password = "";
 $database = "db_pwd_2611500024";
-
-$conn = mysqli_connect($host, $user, $password, $database);
-
-if (!$conn) {
-    die("Koneksi database gagal: " . mysqli_connect_error());
+// Membuat koneksi PHP dengan MySQL menggunakan MySQLi.
+mysqli_report(MYSQLI_REPORT_OFF);
+$koneksi = mysqli_connect($host, $user, $password, $database);
+// Memeriksa keberhasilan koneksi.
+if (!$koneksi) {
+die("Koneksi ke basis data gagal.");
 }
-echo "Koneksi database berhasil!";
-?>
