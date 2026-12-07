@@ -8,3 +8,4 @@
 6. "mengambil satu record menggunakan mysqli prepared
 7. "menentukan sumber nilai formulir tambah dan edit P13"
 8. "menyiapkan data minat untuk prefill checkbox P13"
+9. "menampilkan nilai awal input dan textarea formulir edit P13"
