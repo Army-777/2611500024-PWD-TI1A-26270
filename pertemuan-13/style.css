@@ -1,3 +1,4 @@
+
 * {
   box-sizing: border-box;
 }
@@ -195,6 +196,75 @@ section {
   cursor: pointer;
 }
 
+/* P13: Informasi formulir Edit */
+.edit-information {
+  background-color: #eef2f7;
+  border: 1px solid #cbd5e1;
+  padding: 10px;
+  margin: 12px 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* P13: Tampilan kartu data kontak */
+#hasilKontak {
+  display: block;
+  margin-top: 20px;
+}
+
+#hasilKontak h3 {
+  color: #003366;
+  margin-bottom: 12px;
+}
+
+#hasilKontak section {
+  display: inline-block;
+  vertical-align: top;
+  width: 180px;
+  max-width: 100%;
+  min-height: 180px;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  padding: 10px;
+  margin: 5px;
+  border-radius: 3px;
+  overflow-wrap: anywhere;
+}
+
+#hasilKontak section p {
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 5px 0;
+}
+
+#hasilKontak section a {
+  display: inline-block;
+  background-color: #003366;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 3px;
+}
+
+#hasilKontak section a:hover {
+  background-color: #00509e;
+}
+
+#hasilKontak hr {
+  display: none;
+}
+
+/* Pesan validasi */
+.form-feedback-error {
+  color: #c62828;
+}
+
+.form-feedback-success {
+  color: #2e7d32;
+}
+
 /* Footer */
 footer {
   background-color: #003366;
@@ -207,14 +277,6 @@ footer {
 
 footer p {
   margin: 0;
-}
-
-.form-feedback-error {
-  color: #c62828;
-}
-
-.form-feedback-success {
-  color: #2e7d32;
 }
 
 /* Layout untuk viewport yang lebih lebar */
@@ -245,5 +307,9 @@ footer p {
 
   .nav-toggle {
     display: none;
+  }
+
+  #hasilKontak section {
+    width: 180px;
   }
 }
