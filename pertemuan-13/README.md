@@ -3,3 +3,4 @@
 1. Menyalin artefak Pertemuan 12 sebagai baseline untuk Pertemuan 13.
 2. "menyiapkan direktori dan lingkungan pengembangan pertemuan - 13"
 3. "memeriksa kesiapan basis data dan tabel kontak P13 "
+4. "menambahkan tautan edit pada data kontak P13"
