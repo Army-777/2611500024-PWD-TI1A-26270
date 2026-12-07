@@ -7,3 +7,4 @@
 5. "menambahkan penerimaan dan validasi id melalui get"
 6. "mengambil satu record menggunakan mysqli prepared
 7. "menentukan sumber nilai formulir tambah dan edit P13"
+8. "menyiapkan data minat untuk prefill checkbox P13"
