@@ -10,4 +10,4 @@
 8. "menyiapkan data minat untuk prefill checkbox P13"
 9. "menampilkan nilai awal input dan textarea formulir edit P13"
 10. "menampilkan pilihan radio checkbox dan select formulir edit P13"
-11. "memperbarui style css p13" dan index php
+11. "menonaktifkan pengiriman formulir edit pada P13"
