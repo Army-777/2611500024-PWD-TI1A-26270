@@ -208,31 +208,33 @@ section {
 
 /* P13: Tampilan kartu data kontak */
 #hasilKontak {
-  display: block;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
   margin-top: 20px;
 }
 
 #hasilKontak h3 {
+  grid-column: 1 / -1;
   color: #003366;
-  margin-bottom: 12px;
+  margin: 0 0 12px;
 }
 
 #hasilKontak section {
-  display: inline-block;
-  vertical-align: top;
-  width: 180px;
-  max-width: 100%;
+  display: block;
+  width: 100%;
   min-height: 180px;
   background-color: #ffffff;
   border: 1px solid #cbd5e1;
-  padding: 10px;
-  margin: 5px;
-  border-radius: 3px;
+  padding: 15px;
+  margin: 0;
+  border-radius: 6px;
   overflow-wrap: anywhere;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
 }
 
 #hasilKontak section p {
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.5;
   margin: 5px 0;
 }
@@ -307,9 +309,5 @@ footer p {
 
   .nav-toggle {
     display: none;
-  }
-
-  #hasilKontak section {
-    width: 180px;
   }
 }

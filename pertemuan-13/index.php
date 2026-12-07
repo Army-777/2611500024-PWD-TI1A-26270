@@ -32,7 +32,21 @@ $formData = [
 ];
 
 // P12: Memproses data formulir menggunakan POST.
+// Formulir Edit P13 tidak diproses sebagai INSERT.
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
+
+    $modeEditPOST = isset($_POST["mode_edit"]);
+
+    if ($modeEditPOST) {
+        $_SESSION["flash_message"] = [
+            "type" => "error",
+            "message" => "Penyimpanan perubahan akan diterapkan pada P14."
+        ];
+
+        header("Location: index.php#contact");
+        exit;
+    }
+
     $nama = trim((string)($_POST["nama"] ?? ""));
     $email = trim((string)($_POST["email"] ?? ""));
     $semesterForm = trim((string)($_POST["semester"] ?? ""));
@@ -208,6 +222,11 @@ if ($modeEdit) {
                         "message" => "Data kontak tidak ditemukan."
                     ];
                     $modeEdit = false;
+                } else {
+                    $flashMessage = [
+                        "type" => "success",
+                        "message" => "Data berhasil ditemukan."
+                    ];
                 }
             } else {
                 $flashMessage = [
@@ -424,15 +443,22 @@ $teknologiWeb = [
         </p>
 
         <?php if ($flashMessage): ?>
-            <p class="form-feedback" role="status" aria-live="polite">
+            <p class="form-feedback form-feedback-<?= bersihkan($flashMessage["type"]); ?>"
+                role="status" aria-live="polite">
                 <?= bersihkan($flashMessage["message"]); ?>
             </p>
         <?php endif; ?>
 
         <?php if ($modeEdit && $dataEdit !== null): ?>
             <h3>Formulir Edit Data Kontak</h3>
+
             <p>Menampilkan data kontak dengan ID:
                 <strong><?= bersihkan($dataEdit["id"]); ?></strong>
+            </p>
+
+            <p class="edit-information">
+                Formulir edit sedang dalam tahap penyajian data.
+                Penyimpanan perubahan akan diterapkan pada P14.
             </p>
         <?php else: ?>
             <h3>Formulir Kontak</h3>
@@ -441,6 +467,10 @@ $teknologiWeb = [
         <form id="contactForm" class="js-contact-form"
             data-validation="contact" action="index.php"
             method="post" novalidate>
+
+            <?php if ($modeEdit && $dataEdit !== null): ?>
+                <input type="hidden" name="mode_edit" value="1">
+            <?php endif; ?>
 
             <div class="form-group">
                 <label for="nama">Nama Lengkap</label><br>
@@ -520,8 +550,15 @@ $teknologiWeb = [
                     required><?= bersihkan($nilaiForm["pesan"]); ?></textarea>
             </div>
 
-            <button type="submit">Kirim</button>
-            <button type="reset">Batal</button>
+            <?php if ($modeEdit && $dataEdit !== null): ?>
+                <button type="button" disabled>
+                    Penyimpanan diterapkan pada P14
+                </button>
+                <a href="index.php#contact">Batal</a>
+            <?php else: ?>
+                <button type="submit">Kirim</button>
+                <button type="reset">Batal</button>
+            <?php endif; ?>
 
             <p class="form-feedback" data-form-feedback aria-live="polite"></p>
         </form>
