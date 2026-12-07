@@ -1,3 +1,3 @@
 
 ## PADA PERTEMUAN 13 SAYA MELAKUKAN:
-1. "memeriksa kesiapan basis data dan tabel kontak P13 "
+1. Menyalin artefak Pertemuan 12 sebagai baseline untuk Pertemuan 13.
