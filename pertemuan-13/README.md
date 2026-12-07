@@ -5,3 +5,4 @@
 3. "memeriksa kesiapan basis data dan tabel kontak P13 "
 4. "menambahkan tautan edit pada data kontak P13"
 5. "menambahkan penerimaan dan validasi id melalui get"
+6. "mengambil satu record menggunakan mysqli prepared
