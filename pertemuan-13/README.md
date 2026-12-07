@@ -2,3 +2,4 @@
 ## PADA PERTEMUAN 13 SAYA MELAKUKAN:
 1. Menyalin artefak Pertemuan 12 sebagai baseline untuk Pertemuan 13.
 2. "menyiapkan direktori dan lingkungan pengembangan pertemuan - 13"
+3. "memeriksa kesiapan basis data dan tabel kontak P13 "
